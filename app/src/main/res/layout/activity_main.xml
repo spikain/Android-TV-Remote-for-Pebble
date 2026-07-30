@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <ImageView
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_marginBottom="16dp"
+        android:contentDescription="@string/app_name"
+        android:src="@drawable/logo" />
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:layout_marginBottom="24dp"
+        android:gravity="center" />
+
+    <Button
+        android:id="@+id/pairButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/pair_with_tv" />
+
+    <!-- Only shown once paired (see MainActivity.refreshStatus()) - lets
+         you type into whatever text field is focused on the TV (e.g. a
+         search box) without needing an on-screen keyboard on the watch
+         itself. Sends via TvRemoteBridge.sendText(), which goes through
+         the TV's own IME-injection protocol rather than simulating
+         per-character D-pad presses on a virtual keyboard. -->
+    <EditText
+        android:id="@+id/keyboardInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:hint="@string/keyboard_hint"
+        android:imeOptions="actionSend"
+        android:inputType="text"
+        android:visibility="gone" />
+
+    <!-- Voice input just fills keyboardInput above via Android's own
+         built-in speech recognizer (RecognizerIntent) - it's a phone-side,
+         on-device/Google-handled transcription, same mechanism any normal
+         Android app's mic button uses, with no Pebble/Rebble involvement
+         and no subscription. Deliberately separate from the watch's own
+         dictation_session_create() API, which still routes through
+         Rebble's paid ASR - see the design discussion this was born from.
+         Recognized text lands in the field for a quick look/edit, same as
+         if you'd typed it - Send still has to be tapped to actually push
+         it to the TV. -->
+    <LinearLayout
+        android:id="@+id/keyboardButtonRow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <Button
+            android:id="@+id/sendTextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/send_text_to_tv" />
+
+        <Button
+            android:id="@+id/voiceInputButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="@string/voice_input" />
+
+    </LinearLayout>
+
+</LinearLayout>

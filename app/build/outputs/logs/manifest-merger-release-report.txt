@@ -1,0 +1,403 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:2:1-95:12
+INJECTED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:2:1-95:12
+INJECTED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:2:1-95:12
+INJECTED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:2:1-95:12
+MERGED from [com.google.android.material:material:1.12.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ba3b3c1aa1392d92c7314038bde2a81e/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d5b7cb84dada259cdfb6ec52aec480b8/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ca4b017d0f267414e239776500222be6/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/51197116a5326ef804140485d7a11063/transformed/appcompat-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.rebble.pebblekit2:client:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d14506cc876125939472ff3b5c0c03d5/transformed/client-1.1.0/AndroidManifest.xml:2:1-14:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/5e7bfe066a505fc29f8e37ca8c60e35d/transformed/viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ea1983dc1297b088a518808321283e71/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ad9466ff9e1bf5f189ba9e9355bd9348/transformed/activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/26459358fac6b4298fdfba67217dbe36/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/fb19882195d5a7b7cb462297a76d8990/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ca56fd6da9a6da57960e85ca1b89f73b/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9279571009cd618837ae3b7afad4fd64/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/dceae52166c3f74b06d9cdc2193711aa/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/5c6ef4daaf8f28b5e9b44f7ddac64b63/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4a0c2ed4c8075d39c846d70ec6e668d3/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/451dffe4b9c46b96aadbbf6761217eab/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3f853d42856033426ee28cfe6a3f9894/transformed/core-ktx-1.17.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4a5a0d3cab7088a20a7f62b569f23b32/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/6c2306ff3ef772ad1617c9e646faffca/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3f84d5b9f173c72f2aa8bf90910fcbe2/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/944465975e49aa158320293869b2a9de/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/2d9f48fa13c2b27194882aeda17f3b3c/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4bee69c4ef178136d8e2cdf4ae660709/transformed/core-1.17.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/aaae4f5e121fad033a723af73af743a4/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3cb3e187eaa2aece24694a235d19e380/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/cc1de2f219baefb0ebb09263dd26ac96/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d991dff947bce8b710a0d3f47e1f47d8/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/c2e8f40fa377b245e910717f215dcb35/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/782a01c919511b574ec68632213cd0f5/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/805fe101ccb9ffedfc38c8e0586a01fd/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [io.rebble.pebblekit2:common:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d5b78cbd95e0513013131813b8142383/transformed/common-1.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ed4ebfe08eb5b158165203b341f4c0c4/transformed/datastore-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /Users/dawidbojarski/.gradle/caches/8.13/transforms/de331577cb564cf8a7af52b4328b3b54/transformed/datastore-preferences-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.7] /Users/dawidbojarski/.gradle/caches/8.13/transforms/1cb6803e151807e57d9a9e15751b8b70/transformed/datastore-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /Users/dawidbojarski/.gradle/caches/8.13/transforms/fa68ef6aca6176d003eae73e1ede4ba2/transformed/datastore-preferences-release/AndroidManifest.xml:17:1-22:12
+MERGED from [co.touchlab:kermit-android:2.0.4] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d862efe3775e91ea516c157390a3cd58/transformed/kermit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3ca6dead8a43060797cae1611aba2707/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/2db74e924bf3df67fc61e5d70af95365/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/aaef7cb8e7f2bcc1a8d0217577725140/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/675764e8f525d7b2339dcdaa60bcf936/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/b410a30ca5d680fcf49bb8e41a2215bb/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/00bea0ae493128d88ae6725dfa365ff3/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ff72195191a314dc63b2869c805aff99/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/e14e690a7ca2474f8970a15bc91f1f1c/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/e1ea09c98dfa51b71005ccb538b05d6f/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/e20af9807b50002f56d049ebab3f7367/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/47121d5f8fc815e7f6e8d93de646b134/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/0683d9c0be8509a0347dcc7ddbe867cd/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [co.touchlab:kermit-core-android:2.0.4] /Users/dawidbojarski/.gradle/caches/8.13/transforms/7320cf636eb32b0af2d6e767de2a7596/transformed/kermit-core-release/AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:5:5-67
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:5:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:6:5-79
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:6:22-76
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:8:5-76
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:8:22-73
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:13:5-77
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:13:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_SPECIAL_USE
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:20:5-89
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:20:22-86
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:21:5-77
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:21:22-74
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:24:5-81
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:24:22-78
+queries
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:32:5-36:15
+MERGED from [io.rebble.pebblekit2:client:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d14506cc876125939472ff3b5c0c03d5/transformed/client-1.1.0/AndroidManifest.xml:8:5-12:15
+MERGED from [io.rebble.pebblekit2:client:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d14506cc876125939472ff3b5c0c03d5/transformed/client-1.1.0/AndroidManifest.xml:8:5-12:15
+intent#action:name:io.rebble.pebblekit2.SEND_DATA_TO_WATCH
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:33:9-35:18
+action#io.rebble.pebblekit2.SEND_DATA_TO_WATCH
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:34:13-78
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:34:21-75
+application
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:38:5-93:19
+INJECTED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:38:5-93:19
+MERGED from [com.google.android.material:material:1.12.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ba3b3c1aa1392d92c7314038bde2a81e/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ba3b3c1aa1392d92c7314038bde2a81e/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d5b7cb84dada259cdfb6ec52aec480b8/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d5b7cb84dada259cdfb6ec52aec480b8/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/fb19882195d5a7b7cb462297a76d8990/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/fb19882195d5a7b7cb462297a76d8990/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4bee69c4ef178136d8e2cdf4ae660709/transformed/core-1.17.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4bee69c4ef178136d8e2cdf4ae660709/transformed/core-1.17.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3cb3e187eaa2aece24694a235d19e380/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3cb3e187eaa2aece24694a235d19e380/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/b410a30ca5d680fcf49bb8e41a2215bb/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/b410a30ca5d680fcf49bb8e41a2215bb/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/0683d9c0be8509a0347dcc7ddbe867cd/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/0683d9c0be8509a0347dcc7ddbe867cd/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4bee69c4ef178136d8e2cdf4ae660709/transformed/core-1.17.0/AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:42:9-41
+	android:icon
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:41:9-43
+	android:allowBackup
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:40:9-35
+	android:theme
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:43:9-62
+	android:usesCleartextTraffic
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:44:9-45
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:39:9-52
+activity#com.spikain.androidtvremoteforpebble.MainActivity
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:46:9-54:20
+	android:label
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:49:13-45
+	android:exported
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:48:13-36
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:47:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:50:13-53:29
+action#android.intent.action.MAIN
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:51:17-69
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:51:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:52:17-77
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:52:27-74
+activity#com.spikain.androidtvremoteforpebble.PairingActivity
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:56:9-59:52
+	android:label
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:59:13-49
+	android:exported
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:58:13-37
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:57:13-44
+service#com.spikain.androidtvremoteforpebble.PebbleListenerService
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:64:9-71:19
+	android:exported
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:66:13-36
+	tools:ignore
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:67:13-43
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:65:13-50
+intent-filter#action:name:io.rebble.pebblekit2.RECEIVE_DATA_FROM_WATCH
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:68:13-70:29
+action#io.rebble.pebblekit2.RECEIVE_DATA_FROM_WATCH
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:69:17-87
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:69:25-84
+service#com.spikain.androidtvremoteforpebble.TvConnectionService
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:75:9-82:19
+	android:exported
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:77:13-37
+	android:foregroundServiceType
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:78:13-55
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:76:13-48
+property#android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:79:13-81:233
+	android:value
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:81:17-230
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:80:17-76
+receiver#com.spikain.androidtvremoteforpebble.BootReceiver
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:85:9-91:20
+	android:exported
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:87:13-36
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:86:13-41
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:88:13-90:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:89:17-79
+	android:name
+		ADDED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml:89:25-76
+uses-sdk
+INJECTED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml
+INJECTED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.12.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ba3b3c1aa1392d92c7314038bde2a81e/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ba3b3c1aa1392d92c7314038bde2a81e/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d5b7cb84dada259cdfb6ec52aec480b8/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d5b7cb84dada259cdfb6ec52aec480b8/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ca4b017d0f267414e239776500222be6/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ca4b017d0f267414e239776500222be6/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/51197116a5326ef804140485d7a11063/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/51197116a5326ef804140485d7a11063/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.rebble.pebblekit2:client:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d14506cc876125939472ff3b5c0c03d5/transformed/client-1.1.0/AndroidManifest.xml:6:5-44
+MERGED from [io.rebble.pebblekit2:client:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d14506cc876125939472ff3b5c0c03d5/transformed/client-1.1.0/AndroidManifest.xml:6:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/5e7bfe066a505fc29f8e37ca8c60e35d/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/5e7bfe066a505fc29f8e37ca8c60e35d/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ea1983dc1297b088a518808321283e71/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ea1983dc1297b088a518808321283e71/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ad9466ff9e1bf5f189ba9e9355bd9348/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ad9466ff9e1bf5f189ba9e9355bd9348/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/26459358fac6b4298fdfba67217dbe36/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/26459358fac6b4298fdfba67217dbe36/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/fb19882195d5a7b7cb462297a76d8990/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/fb19882195d5a7b7cb462297a76d8990/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ca56fd6da9a6da57960e85ca1b89f73b/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ca56fd6da9a6da57960e85ca1b89f73b/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9279571009cd618837ae3b7afad4fd64/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9279571009cd618837ae3b7afad4fd64/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/dceae52166c3f74b06d9cdc2193711aa/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/dceae52166c3f74b06d9cdc2193711aa/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/5c6ef4daaf8f28b5e9b44f7ddac64b63/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/5c6ef4daaf8f28b5e9b44f7ddac64b63/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4a0c2ed4c8075d39c846d70ec6e668d3/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4a0c2ed4c8075d39c846d70ec6e668d3/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/451dffe4b9c46b96aadbbf6761217eab/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/451dffe4b9c46b96aadbbf6761217eab/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3f853d42856033426ee28cfe6a3f9894/transformed/core-ktx-1.17.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3f853d42856033426ee28cfe6a3f9894/transformed/core-ktx-1.17.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4a5a0d3cab7088a20a7f62b569f23b32/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4a5a0d3cab7088a20a7f62b569f23b32/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/6c2306ff3ef772ad1617c9e646faffca/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/6c2306ff3ef772ad1617c9e646faffca/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3f84d5b9f173c72f2aa8bf90910fcbe2/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3f84d5b9f173c72f2aa8bf90910fcbe2/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/944465975e49aa158320293869b2a9de/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/944465975e49aa158320293869b2a9de/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/2d9f48fa13c2b27194882aeda17f3b3c/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/2d9f48fa13c2b27194882aeda17f3b3c/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4bee69c4ef178136d8e2cdf4ae660709/transformed/core-1.17.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4bee69c4ef178136d8e2cdf4ae660709/transformed/core-1.17.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/aaae4f5e121fad033a723af73af743a4/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/aaae4f5e121fad033a723af73af743a4/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3cb3e187eaa2aece24694a235d19e380/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3cb3e187eaa2aece24694a235d19e380/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/cc1de2f219baefb0ebb09263dd26ac96/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/cc1de2f219baefb0ebb09263dd26ac96/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d991dff947bce8b710a0d3f47e1f47d8/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d991dff947bce8b710a0d3f47e1f47d8/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/c2e8f40fa377b245e910717f215dcb35/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/c2e8f40fa377b245e910717f215dcb35/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/782a01c919511b574ec68632213cd0f5/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/782a01c919511b574ec68632213cd0f5/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/805fe101ccb9ffedfc38c8e0586a01fd/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/805fe101ccb9ffedfc38c8e0586a01fd/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [io.rebble.pebblekit2:common:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d5b78cbd95e0513013131813b8142383/transformed/common-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [io.rebble.pebblekit2:common:1.1.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d5b78cbd95e0513013131813b8142383/transformed/common-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ed4ebfe08eb5b158165203b341f4c0c4/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ed4ebfe08eb5b158165203b341f4c0c4/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /Users/dawidbojarski/.gradle/caches/8.13/transforms/de331577cb564cf8a7af52b4328b3b54/transformed/datastore-preferences-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /Users/dawidbojarski/.gradle/caches/8.13/transforms/de331577cb564cf8a7af52b4328b3b54/transformed/datastore-preferences-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] /Users/dawidbojarski/.gradle/caches/8.13/transforms/1cb6803e151807e57d9a9e15751b8b70/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] /Users/dawidbojarski/.gradle/caches/8.13/transforms/1cb6803e151807e57d9a9e15751b8b70/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /Users/dawidbojarski/.gradle/caches/8.13/transforms/fa68ef6aca6176d003eae73e1ede4ba2/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /Users/dawidbojarski/.gradle/caches/8.13/transforms/fa68ef6aca6176d003eae73e1ede4ba2/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [co.touchlab:kermit-android:2.0.4] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d862efe3775e91ea516c157390a3cd58/transformed/kermit-release/AndroidManifest.xml:5:5-44
+MERGED from [co.touchlab:kermit-android:2.0.4] /Users/dawidbojarski/.gradle/caches/8.13/transforms/d862efe3775e91ea516c157390a3cd58/transformed/kermit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3ca6dead8a43060797cae1611aba2707/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3ca6dead8a43060797cae1611aba2707/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/2db74e924bf3df67fc61e5d70af95365/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/2db74e924bf3df67fc61e5d70af95365/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/aaef7cb8e7f2bcc1a8d0217577725140/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/aaef7cb8e7f2bcc1a8d0217577725140/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/675764e8f525d7b2339dcdaa60bcf936/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/675764e8f525d7b2339dcdaa60bcf936/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/b410a30ca5d680fcf49bb8e41a2215bb/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/b410a30ca5d680fcf49bb8e41a2215bb/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/00bea0ae493128d88ae6725dfa365ff3/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/00bea0ae493128d88ae6725dfa365ff3/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ff72195191a314dc63b2869c805aff99/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/ff72195191a314dc63b2869c805aff99/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/e14e690a7ca2474f8970a15bc91f1f1c/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/e14e690a7ca2474f8970a15bc91f1f1c/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/e1ea09c98dfa51b71005ccb538b05d6f/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/e1ea09c98dfa51b71005ccb538b05d6f/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/e20af9807b50002f56d049ebab3f7367/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/e20af9807b50002f56d049ebab3f7367/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/47121d5f8fc815e7f6e8d93de646b134/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/47121d5f8fc815e7f6e8d93de646b134/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/0683d9c0be8509a0347dcc7ddbe867cd/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/0683d9c0be8509a0347dcc7ddbe867cd/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [co.touchlab:kermit-core-android:2.0.4] /Users/dawidbojarski/.gradle/caches/8.13/transforms/7320cf636eb32b0af2d6e767de2a7596/transformed/kermit-core-release/AndroidManifest.xml:5:5-44
+MERGED from [co.touchlab:kermit-core-android:2.0.4] /Users/dawidbojarski/.gradle/caches/8.13/transforms/7320cf636eb32b0af2d6e767de2a7596/transformed/kermit-core-release/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/dawidbojarski/Downloads/pebble-tv-remote-full/android-app/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/fb19882195d5a7b7cb462297a76d8990/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3cb3e187eaa2aece24694a235d19e380/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3cb3e187eaa2aece24694a235d19e380/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/b410a30ca5d680fcf49bb8e41a2215bb/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/b410a30ca5d680fcf49bb8e41a2215bb/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/fb19882195d5a7b7cb462297a76d8990/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/fb19882195d5a7b7cb462297a76d8990/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/fb19882195d5a7b7cb462297a76d8990/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/fb19882195d5a7b7cb462297a76d8990/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/fb19882195d5a7b7cb462297a76d8990/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/fb19882195d5a7b7cb462297a76d8990/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/fb19882195d5a7b7cb462297a76d8990/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4bee69c4ef178136d8e2cdf4ae660709/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4bee69c4ef178136d8e2cdf4ae660709/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4bee69c4ef178136d8e2cdf4ae660709/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+permission#com.spikain.androidtvremoteforpebble.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4bee69c4ef178136d8e2cdf4ae660709/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4bee69c4ef178136d8e2cdf4ae660709/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4bee69c4ef178136d8e2cdf4ae660709/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4bee69c4ef178136d8e2cdf4ae660709/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4bee69c4ef178136d8e2cdf4ae660709/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+uses-permission#com.spikain.androidtvremoteforpebble.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4bee69c4ef178136d8e2cdf4ae660709/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/dawidbojarski/.gradle/caches/8.13/transforms/4bee69c4ef178136d8e2cdf4ae660709/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3cb3e187eaa2aece24694a235d19e380/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3cb3e187eaa2aece24694a235d19e380/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/dawidbojarski/.gradle/caches/8.13/transforms/3cb3e187eaa2aece24694a235d19e380/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dawidbojarski/.gradle/caches/8.13/transforms/9ed3224e05d2caee114385678a070413/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92

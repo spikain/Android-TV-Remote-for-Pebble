@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- We only ever talk to the TV while on the home WiFi network. -->
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+
+    <!-- For TvConnectionService, which keeps the TV connection alive in
+         the background instead of only reconnecting when MainActivity
+         happens to be open. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <!-- "specialUse", not "connectedDevice" - connectedDevice specifically
+         requires a Bluetooth/USB/NFC/IR-style permission to prove an
+         actual device connection, which doesn't fit us (we talk to the TV
+         over a plain TCP/TLS socket on WiFi, not any of those). specialUse
+         is Android's catch-all for "runs indefinitely, no natural
+         stopping point, doesn't fit the other categories." -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- So BootReceiver can restart the connection service after a reboot
+         without the user needing to open the app first. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- Lets us see the Pebble/Core companion app's own components -
+         required since Android 11 (package-visibility rules block apps
+         from seeing each other by default). Without this,
+         DefaultPebbleAndroidAppPicker.getAllEligibleApps() silently comes
+         back empty from inside our app, which makes every incoming watch
+         message get rejected as "from a non-selected app." -->
+    <queries>
+        <intent>
+            <action android:name="io.rebble.pebblekit2.SEND_DATA_TO_WATCH" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".AndroidTvRemoteForPebbleApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.AndroidTvRemoteForPebble"
+        android:usesCleartextTraffic="false">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".PairingActivity"
+            android:exported="false"
+            android:label="@string/pair_with_tv" />
+
+        <!-- Registers us with the Pebble/Core companion app to receive
+             AppMessages from our watchapp. See PebbleKitAndroid2:
+             https://github.com/pebble-dev/PebbleKitAndroid2 -->
+        <service
+            android:name=".PebbleListenerService"
+            android:exported="true"
+            tools:ignore="ExportedService">
+            <intent-filter>
+                <action android:name="io.rebble.pebblekit2.RECEIVE_DATA_FROM_WATCH" />
+            </intent-filter>
+        </service>
+
+        <!-- Keeps the androidtvremote2 connection alive in the background -
+             see TvConnectionService.kt for the full reasoning. -->
+        <service
+            android:name=".TvConnectionService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Maintains a persistent network connection to a paired Android TV device so remote-control commands sent from a Pebble watch can be relayed with no noticeable delay, even when the app UI isn't open." />
+        </service>
+
+        <!-- Restarts TvConnectionService after a reboot. -->
+        <receiver
+            android:name=".BootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+
+</manifest>

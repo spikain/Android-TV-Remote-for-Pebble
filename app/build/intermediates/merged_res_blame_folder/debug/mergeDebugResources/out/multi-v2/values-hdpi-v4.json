@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.spikain.androidtvremoteforpebble.app-mergeDebugResources-35:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "/Users/dawidbojarski/.gradle/caches/8.13/transforms/51197116a5326ef804140485d7a11063/transformed/appcompat-1.7.0/res/values-hdpi-v4/values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

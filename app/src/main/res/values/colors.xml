@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matches the logo's own black backdrop exactly, so the adaptive
+         icon's background layer and the foreground art's chroma-keyed-out
+         black areas (the watch's screen, mainly) blend seamlessly - see
+         the foreground mipmaps' own generation notes. -->
+    <color name="ic_launcher_background">#000000</color>
+</resources>
